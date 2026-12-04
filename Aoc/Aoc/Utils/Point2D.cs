@@ -113,7 +113,6 @@ public struct Point2D : IEquatable<Point2D>
     /// <summary>
     /// Considering the input Point2D as a directional vector, rotates the vector 90 degrees to the right (clockwise).
     /// </summary>
-    /// <param name="point"></param>
     /// <returns></returns>
     public Point2D RotateRight90()
     {
